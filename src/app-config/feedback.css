@@ -1,0 +1,265 @@
+/*
+ * The design's tokens, from the Figma file's "Design System" page, laid over the RSK kit's.
+ * #AD1FEA plum · #C75AF6 its hover · #4661E6 blue · #7C91F9 its hover · #373F68 navy · #3A4374 ink · #647196 grey · #8C92B3 pale grey
+ * #F2F4FF / #CFD7FF tags · #F7F8FD page · #F49F85 planned · #62BCFA live · #D73737 / #E98888 red
+ */
+:root,
+.light {
+  --plum: #ad1fea;
+  --plum-soft: #c75af6;
+  --blue: #4661e6;
+  --blue-soft: #7c91f9;
+  --navy: #373f68;
+  --navy-soft: #656ea3;
+  --pale: #8c92b3;
+  --tag: #f2f4ff;
+  --tag-hover: #cfd7ff;
+  --planned: #f49f85;
+  --live: #62bcfa;
+
+  --canvas: #f7f8fd;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-sunken: #f7f8fd;
+  --overlay: rgb(0 0 0 / 0.5);
+
+  --fg: #3a4374;
+  --fg-muted: #647196;
+  --border: rgb(140 146 179 / 0.25);
+  --border-strong: #8c92b3;
+  --border-subtle: rgb(140 146 179 / 0.25);
+  --hover: #f2f4ff;
+
+  --danger: #d73737;
+  --danger-soft: #e98888;
+  --accent: #ad1fea;
+  --accent-fg: #ffffff;
+  --accent-hover: #c75af6;
+  --ring: #4661e6;
+  --ink-thickness: 0px;
+  --shadow-menu: 0 0.625rem 2.5rem -0.4375rem rgb(55 63 104 / 0.35);
+}
+
+@theme inline {
+  --color-white: #ffffff;
+  --color-plum: var(--plum);
+  --color-plum-soft: var(--plum-soft);
+  --color-blue: var(--blue);
+  --color-blue-soft: var(--blue-soft);
+  --color-navy: var(--navy);
+  --color-navy-soft: var(--navy-soft);
+  --color-pale: var(--pale);
+  --color-tag: var(--tag);
+  --color-tag-hover: var(--tag-hover);
+  --color-stage-planned: var(--planned);
+  --color-stage-live: var(--live);
+  --color-danger-soft: var(--danger-soft);
+  --shadow-menu: var(--shadow-menu);
+}
+
+@theme {
+  --radius-card: 0.625rem;
+  --radius-box: 0.3125rem;
+  --breakpoint-tablet: 48rem;
+  --breakpoint-desktop: 72rem;
+  --grid-template-columns-page: 15.9375rem minmax(0, 1fr);
+}
+
+/* The page's column: 327, 689 and 1110 pixels on the three designs. */
+@utility column {
+  width: min(100% - 3rem, 69.375rem);
+  margin-inline: auto;
+
+  @media (width >= 48rem) {
+    width: min(100% - 4.9375rem, 69.375rem);
+  }
+}
+
+/* The forms' and a feedback's own page: 540 and 730 pixels. */
+@utility form-column {
+  width: min(100% - 3rem, 33.75rem);
+  margin-inline: auto;
+}
+@utility detail-column {
+  width: min(100% - 3rem, 45.625rem);
+  margin-inline: auto;
+
+  @media (width >= 48rem) {
+    width: min(100% - 4.9375rem, 45.625rem);
+  }
+}
+
+/* The design system's text styles, with their phone sizes. */
+@utility type-h1 {
+  font: 700 1.125rem/1.625rem var(--font-sans);
+  letter-spacing: -0.0156rem;
+
+  @media (width >= 48rem) {
+    font-size: 1.5rem;
+    line-height: 2.1875rem;
+    letter-spacing: -0.0206rem;
+  }
+}
+@utility type-h2 {
+  font: 700 0.9375rem/1.375rem var(--font-sans);
+  letter-spacing: -0.0119rem;
+
+  @media (width >= 48rem) {
+    font-size: 1.25rem;
+    line-height: 1.8125rem;
+    letter-spacing: -0.0156rem;
+  }
+}
+@utility type-h3 {
+  font: 700 1.125rem/1.625rem var(--font-sans);
+  letter-spacing: -0.0156rem;
+}
+/* A card's title: 18 pixels, 13 on a phone. */
+@utility type-card {
+  font: 700 0.8125rem/1.1875rem var(--font-sans);
+  letter-spacing: -0.0113rem;
+
+  @media (width >= 48rem) {
+    font-size: 1.125rem;
+    line-height: 1.625rem;
+    letter-spacing: -0.0156rem;
+  }
+}
+@utility type-card-text {
+  font: 400 0.8125rem/1.1875rem var(--font-sans);
+
+  @media (width >= 48rem) {
+    font-size: 1rem;
+    line-height: 1.4375rem;
+  }
+}
+/* The roadmap's cards keep the phone's sizes on a tablet. */
+@utility type-stage {
+  font: 700 0.8125rem/1.1875rem var(--font-sans);
+  letter-spacing: -0.0113rem;
+
+  @media (width >= 72rem) {
+    font-size: 1.125rem;
+    line-height: 1.625rem;
+    letter-spacing: -0.0156rem;
+  }
+}
+@utility type-stage-text {
+  font: 400 0.8125rem/1.1875rem var(--font-sans);
+
+  @media (width >= 72rem) {
+    font-size: 1rem;
+    line-height: 1.4375rem;
+  }
+}
+@utility type-body-1 {
+  font: 400 1rem/1.4375rem var(--font-sans);
+}
+@utility type-body-1-bold {
+  font: 700 1rem/1.4375rem var(--font-sans);
+}
+@utility type-body-2 {
+  font: 400 0.8125rem/1.1875rem var(--font-sans);
+
+  @media (width >= 48rem) {
+    font-size: 0.9375rem;
+    line-height: 1.375rem;
+  }
+}
+@utility type-tag {
+  font: 600 0.8125rem/1.1875rem var(--font-sans);
+}
+@utility type-count {
+  font: 700 0.8125rem/1.1875rem var(--font-sans);
+  letter-spacing: -0.0113rem;
+}
+/* Labels, buttons and names: 14 pixels, 13 on a phone. */
+@utility type-h4 {
+  font: 700 0.8125rem/1.1875rem var(--font-sans);
+
+  @media (width >= 48rem) {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+}
+@utility type-h4-regular {
+  font: 400 0.8125rem/1.1875rem var(--font-sans);
+
+  @media (width >= 48rem) {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+}
+@utility type-sub {
+  font: 500 0.8125rem/1.1875rem var(--font-sans);
+
+  @media (width >= 48rem) {
+    font-size: 0.9375rem;
+    line-height: 1.375rem;
+  }
+}
+/* The kit's sign-in pages ask for these. */
+@utility type-panel-title {
+  font: 700 1.5rem/2.1875rem var(--font-sans);
+}
+@utility type-body {
+  font: 400 1rem/1.4375rem var(--font-sans);
+}
+
+/* Tracking breaks Arabic's joined letters. */
+[lang='ar'] [class*='type-'] {
+  letter-spacing: 0;
+}
+
+/* The board's name sits on the design's blurred colours. */
+@utility board-cover {
+  background: url('/board/mobile.png') center / 100% 100%;
+
+  @media (width >= 48rem) {
+    background-image: url('/board/tablet.png');
+  }
+  @media (width >= 72rem) {
+    background-image: url('/board/desktop.png');
+  }
+}
+
+@keyframes vote-up {
+  40% {
+    transform: translateY(-0.25rem);
+  }
+}
+/* The arrow hops when a vote is given. */
+@utility vote-hop {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: vote-up 300ms ease-out;
+  }
+}
+
+/* Text runs in its own direction ("Add a dark theme" in the Arabic app too), from the page's side of the box. */
+@utility own-direction {
+  unicode-bidi: plaintext;
+
+  [dir='rtl'] & {
+    text-align: right;
+  }
+}
+
+/* The sign-in pages' kit fields and buttons, sized and shaped like this app's. */
+@utility auth-look {
+  input {
+    font: 400 0.9375rem/1.375rem var(--font-sans);
+  }
+  input,
+  [data-slot='input'] {
+    min-height: 3rem;
+    border-radius: 0.3125rem;
+  }
+  label {
+    font: 700 0.875rem/1.25rem var(--font-sans);
+  }
+  button[type='submit'] {
+    font: 700 0.875rem/1.25rem var(--font-sans);
+    height: 2.75rem;
+    border-radius: 0.625rem;
+  }
+}

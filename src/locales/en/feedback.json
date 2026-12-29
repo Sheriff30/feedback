@@ -1,0 +1,128 @@
+{
+  "title": "Feedback",
+  "skip": "Skip to content",
+  "back": "Go Back",
+  "boardOf": "Feedback Board",
+  "menu": "Open the menu",
+  "closeMenu": "Close the menu",
+  "filters": "Filter by category",
+  "add": "Add Feedback",
+  "category": {
+    "all": "All",
+    "ui": "UI",
+    "ux": "UX",
+    "enhancement": "Enhancement",
+    "bug": "Bug",
+    "feature": "Feature"
+  },
+  "status": {
+    "suggestion": "Suggestion",
+    "planned": "Planned",
+    "in-progress": "In-Progress",
+    "live": "Live"
+  },
+  "stageText": {
+    "planned": "Ideas prioritized for research",
+    "in-progress": "Currently being developed",
+    "live": "Released features"
+  },
+  "roadmap": {
+    "title": "Roadmap",
+    "view": "View",
+    "viewAll": "View the roadmap",
+    "none": "Nothing here yet."
+  },
+  "sort": {
+    "label": "Sort by :",
+    "mostVotes": "Most Upvotes",
+    "leastVotes": "Least Upvotes",
+    "mostComments": "Most Comments",
+    "leastComments": "Least Comments"
+  },
+  "suggestions_one": "{{count}} Suggestion",
+  "suggestions_other": "{{count}} Suggestions",
+  "comments_zero": "No Comments",
+  "comments_one": "{{count}} Comment",
+  "comments_other": "{{count}} Comments",
+  "vote_one": "Upvote “{{title}}”, {{count}} vote so far",
+  "vote_other": "Upvote “{{title}}”, {{count}} votes so far",
+  "empty": {
+    "title": "There is no feedback yet.",
+    "text": "Got a suggestion? Found a bug that needs to be squashed? We love hearing about new ideas to improve our app.",
+    "fill": "Bring in the demo’s feedback",
+    "filled": "Your board has the demo’s feedback now",
+    "share": "Copy the board’s link"
+  },
+  "detail": {
+    "edit": "Edit Feedback",
+    "reply": "Reply",
+    "replyTo": "Reply to {{name}}",
+    "postReply": "Post Reply",
+    "addComment": "Add Comment",
+    "hint": "Type your comment here",
+    "replyHint": "Type your reply here",
+    "left_one": "{{count}} character left",
+    "left_other": "{{count}} characters left",
+    "post": "Post Comment",
+    "delete": "Delete",
+    "deleteOf": "Delete {{name}}’s comment"
+  },
+  "form": {
+    "new": "Create New Feedback",
+    "editing": "Editing ‘⁨{{title}}⁩’",
+    "title": "Feedback Title",
+    "titleHint": "Add a short, descriptive headline",
+    "category": "Category",
+    "categoryHint": "Choose a category for your feedback",
+    "status": "Update Status",
+    "statusHint": "Change feedback state",
+    "detail": "Feedback Detail",
+    "detailHint": "Include any specific comments on what should be improved, added, etc.",
+    "add": "Add Feedback",
+    "save": "Save Changes",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "empty": "Can’t be empty",
+    "close": "Close"
+  },
+  "delete": {
+    "title": "Delete “⁨{{name}}⁩”?",
+    "request": "Its votes and comments go with it. This can’t be undone.",
+    "commentTitle": "Delete this comment?",
+    "comment": "Any replies to it go too. This can’t be undone.",
+    "confirm": "Yes, delete it",
+    "cancel": "No, go back"
+  },
+  "failed": {
+    "title": "We couldn’t load this board. Check your connection and try again.",
+    "retry": "Try again",
+    "change": "That couldn’t be saved, so we took it back. Check your connection and try again.",
+    "missing": "There is no board at this link",
+    "missingText": "It may have been mistyped, or its owner has left.",
+    "home": "Go to the demo board"
+  },
+  "account": {
+    "guest": "Account: not signed in",
+    "join": "Sign in",
+    "open": "{{name}}’s account",
+    "demo": "You’re trying the demo",
+    "demoHint": "Your changes stay in this browser.",
+    "visiting": "You’re reading a shared board",
+    "visitingHint": "Sign up to vote and comment.",
+    "signUp": "Create an account",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "language": "العربية",
+    "reset": "Put the samples back",
+    "resetDone": "The samples are back",
+    "copy": "Copy my board’s link",
+    "copied": "Link copied. Anyone who opens it can read your board",
+    "copyFailed": "The link couldn’t be copied",
+    "rename": "Rename my board",
+    "mine": "My own board",
+    "needed": "Create an account to take part",
+    "renameText": "People see this name when they open your link.",
+    "name": "Board name",
+    "saveName": "Save the name"
+  }
+}
