@@ -2,7 +2,7 @@
 
 Ask people what to build next: a board of ideas they vote on and talk about, and a roadmap that shows what became of them. In English and Arabic.
 
-**Live:** https://LIVE
+**Live:** https://feedback-sooty-eight.vercel.app
 
 ## What it does
 
